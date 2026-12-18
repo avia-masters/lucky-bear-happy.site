@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Allow: /images/
+Disallow: 
+
+Host: lucky-bear-happy.site
+Sitemap: https://lucky-bear-happy.site/sitemap.xml
